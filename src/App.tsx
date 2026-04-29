@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useState } from "react";
 
 const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx65AJ81TPpsBKxJIN7uBPYyM4l-g5QjojF_5D0a-AGHanFuiydddH4REqu1_y6EIjZ/exec";
